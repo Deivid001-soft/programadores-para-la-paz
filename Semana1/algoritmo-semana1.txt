@@ -1,0 +1,13 @@
+Algoritmo para compartir información confiable en internet:
+
+Identificar el origen: Buscar la fuente original de la información y verificar su reputación.
+
+Analizar la fecha: Confirmar que la noticia o dato sea actual y no un evento pasado sacado de contexto.
+
+Contrastar datos: Consultar al menos dos medios o fuentes oficiales adicionales para validar la veracidad.
+
+Evaluar el tono: Desconfiar de titulares sensacionalistas o que apelen excesivamente a las emociones.
+
+Verificar autoría: Investigar quién firma la información y si es un experto o entidad reconocida en el tema.
+
+Difundir con responsabilidad: Una vez confirmada la veracidad, compartir la información citando la fuente original.
